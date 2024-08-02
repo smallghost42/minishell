@@ -6,7 +6,7 @@
 /*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/30 09:21:35 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:35:21 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/08/02 11:39:37 by trazanad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,8 +37,6 @@
 # include <readline/readline.h>
 
 # include <readline/history.h>
-
-# include <string.h> //0
 
 # include "./libft/libft.h"
 
