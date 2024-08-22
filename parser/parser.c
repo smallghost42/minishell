@@ -3,14 +3,26 @@
 /*                                                        :::      ::::::::   */
 /*   parser.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: trazanad <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/08/20 10:09:16 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/21 13:58:06 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/08/22 07:21:03 by trazanad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "parser.h"
 
-static t_assign	*assgin_lst = NULL;
+void	parse_cmd(t_token *tk)
+{
+	t_cmd	*cmd;
+	t_token	*tmp;
 
+	cmd = create_cmd(tk);
+	tmp = tk->next;
+	while (tmp)
+	{
+		if (tmp->type != TK_PIPE)
+			cmd_add_back(&cmd, create_cmd(tmp));
+		tmp = tmp->next;
+	}
+}
