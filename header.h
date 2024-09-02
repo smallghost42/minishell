@@ -6,7 +6,7 @@
 /*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/30 09:21:35 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:39:37 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/09/02 15:40:03 by trazanad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,8 @@
 # include <errno.h>
 
 # include <sys/types.h>
+
+# include <sys/wait.h>
 
 # include <sys/stat.h>
 
