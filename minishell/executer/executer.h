@@ -6,7 +6,7 @@
 /*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/09/11 17:03:37 by trazanad          #+#    #+#             */
-/*   Updated: 2024/09/11 17:09:49 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/09/12 10:28:16 by trazanad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,5 +17,7 @@
 # include "../header.h"
 
 void	execute(t_sh_params **sh_params);
+int		handle_stdin(t_cmd *cmd);
+int		handle_stdout(t_cmd *cmd);
 
 #endif
