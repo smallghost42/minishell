@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   exit_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/04 10:19:02 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 13:43:46 by trazanad         ###   ########.fr       */
+/*   Created: 2024/11/04 10:19:02 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 13:43:46 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

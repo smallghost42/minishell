@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   unset.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/09/09 09:14:28 by ferafano          #+#    #+#             */
-/*   Updated: 2024/11/03 15:12:19 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/11/03 15:12:19 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

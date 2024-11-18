@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putendl_fd.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/26 08:14:48 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:09:21 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/26 08:14:48 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:09:21 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

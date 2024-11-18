@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   redirection_utils.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/19 11:08:02 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/03 15:54:52 by trazanad         ###   ########.fr       */
+/*   Created: 2024/10/19 11:08:02 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/03 15:54:52 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

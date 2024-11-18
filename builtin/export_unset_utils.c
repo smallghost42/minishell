@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   export_unset_utils.c                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/03 15:11:43 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/03 15:58:30 by trazanad         ###   ########.fr       */
+/*   Created: 2024/11/03 15:11:43 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/03 15:58:30 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

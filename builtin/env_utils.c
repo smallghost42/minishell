@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   env_utils.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/09/16 14:57:20 by ferafano          #+#    #+#             */
-/*   Updated: 2024/11/03 15:49:38 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/11/03 15:49:38 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

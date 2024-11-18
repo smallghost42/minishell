@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   tk_operation.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/11 14:48:16 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/03 14:45:34 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/11 14:48:16 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/03 14:45:34 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

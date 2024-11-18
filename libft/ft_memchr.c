@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/21 10:39:38 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:08:50 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/21 10:39:38 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:08:50 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_retire_space.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/08/02 11:46:26 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 14:13:53 by trazanad         ###   ########.fr       */
+/*   Created: 2024/08/02 11:46:26 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 14:13:53 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

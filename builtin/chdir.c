@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   chdir.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/02 15:43:23 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 09:29:15 by trazanad         ###   ########.fr       */
+/*   Created: 2024/11/02 15:43:23 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 09:29:15 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

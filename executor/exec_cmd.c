@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   exec_cmd.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/19 11:19:08 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 08:10:14 by trazanad         ###   ########.fr       */
+/*   Created: 2024/10/19 11:19:08 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 08:10:14 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

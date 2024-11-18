@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   minishell.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/11 13:15:38 by trazanad          #+#    #+#             */
-/*   Updated: 2024/10/19 10:03:29 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/11 13:15:38 by ferafano          #+#    #+#             */
+/*   Updated: 2024/10/19 10:03:29 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   exec_builtin.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/19 11:23:16 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 07:58:02 by trazanad         ###   ########.fr       */
+/*   Created: 2024/10/19 11:23:16 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 07:58:02 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

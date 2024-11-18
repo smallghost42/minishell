@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   header.h                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/11 13:14:05 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 09:39:49 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/11 13:14:05 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 09:39:49 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

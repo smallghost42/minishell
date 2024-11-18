@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/20 10:21:41 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:10:44 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/20 10:21:41 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:10:44 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

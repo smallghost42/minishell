@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strmapi.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/26 08:50:52 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:10:21 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/26 08:50:52 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:10:21 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   exec_pipeline_utils.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/13 11:12:03 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 07:58:21 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/13 11:12:03 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 07:58:21 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

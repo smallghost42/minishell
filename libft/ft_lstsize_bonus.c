@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/28 08:27:18 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:08:47 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/28 08:27:18 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:08:47 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

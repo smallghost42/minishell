@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   utils.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/03 14:50:40 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/03 15:00:40 by trazanad         ###   ########.fr       */
+/*   Created: 2024/11/03 14:50:40 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/03 15:00:40 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

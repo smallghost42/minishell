@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   expand_quote.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/11 15:38:39 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/04 10:06:23 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/11 15:38:39 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/04 10:06:23 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

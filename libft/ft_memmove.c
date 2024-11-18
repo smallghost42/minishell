@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/21 09:22:45 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:08:59 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/21 09:22:45 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:08:59 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

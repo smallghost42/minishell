@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_envp.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/09/11 10:41:41 by ferafano          #+#    #+#             */
-/*   Updated: 2024/11/02 14:59:06 by trazanad         ###   ########.fr       */
+/*   Updated: 2024/11/02 14:59:06 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

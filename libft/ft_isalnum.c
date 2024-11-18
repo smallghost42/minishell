@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/19 15:13:46 by trazanad          #+#    #+#             */
-/*   Updated: 2024/08/02 11:07:53 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/19 15:13:46 by ferafano          #+#    #+#             */
+/*   Updated: 2024/08/02 11:07:53 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

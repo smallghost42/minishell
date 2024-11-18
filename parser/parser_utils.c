@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/10/19 10:59:44 by trazanad          #+#    #+#             */
-/*   Updated: 2024/10/31 17:10:35 by trazanad         ###   ########.fr       */
+/*   Created: 2024/10/19 10:59:44 by ferafano          #+#    #+#             */
+/*   Updated: 2024/10/31 17:10:35 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

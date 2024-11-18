@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/02/20 09:20:35 by trazanad          #+#    #+#             */
-/*   Updated: 2024/10/14 09:01:57 by trazanad         ###   ########.fr       */
+/*   Created: 2024/02/20 09:20:35 by ferafano          #+#    #+#             */
+/*   Updated: 2024/10/14 09:01:57 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

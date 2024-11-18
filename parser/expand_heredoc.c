@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   expand_heredoc.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: trazanad <trazanad@student.42antananari    +#+  +:+       +#+        */
+/*   By: ferafano <ferafano@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/09/11 15:35:14 by trazanad          #+#    #+#             */
-/*   Updated: 2024/11/11 08:35:50 by trazanad         ###   ########.fr       */
+/*   Created: 2024/09/11 15:35:14 by ferafano          #+#    #+#             */
+/*   Updated: 2024/11/11 08:35:50 by ferafano         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
